@@ -2,17 +2,14 @@ const express = require('express');
 const mysql = require('mysql2');
 const cors = require('cors');
 
-const db = mysql.createConnection({
-  host: 'mysql.railway.internal',
-  port: 3306, 
-  user: 'root',
-  password: 'HdGYqzuUDPEkfTmshVhNJxyMBVxTLrKZ',
-  database: 'railway'
-});
+const db = mysql.createConnection(process.env.MYSQL_PUBLIC_URL);
 
-db.connect(err => {
-  if (err) { console.error('DB Error:', err.message); process.exit(1); }
-  console.log('✅ Pharma Database Connected — http://localhost:3000');
+db.connect((err) => {
+  if (err) {
+    console.log("DB Error:", err);
+    process.exit(1);
+  }
+  console.log("✅ Pharma Database Connected");
 });
 
 const app = express();
