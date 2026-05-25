@@ -1,0 +1,169 @@
+/* 1. Global Variables & Theme */
+:root {
+  --bg: #080c14;           /* Deep dark background */
+  --surface: #0e1420;      /* Card and Navbar background */
+  --border: #1e2d45;       /* Subtle borders */
+  --accent: #00d4ff;       /* Primary Cyan accent */
+  --accent2: #7c3aed;      /* Secondary Purple for gradients */
+  --text: #cdd6f4;         /* Main text color */
+  --muted: #6b7a99;        /* Dimmed text */
+  --success: #00e676;      /* Valid/Success Green */
+  --warning: #ffb300;      /* Warning Yellow */
+  --danger: #ff4d4d;       /* Expired/Danger Red */
+}
+
+/* 2. Base Reset */
+* { 
+  box-sizing: border-box; 
+  margin: 0; 
+  padding: 0; 
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Space Grotesk', sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* 3. Navigation Bar */
+.navbar {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  position: sticky; 
+  top: 0; 
+  z-index: 100;
+}
+
+.brand {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 2px;
+}
+
+/* 4. Tab Buttons */
+.nav-tabs-custom { 
+  display: flex; 
+  gap: 8px; 
+}
+
+.tab-btn {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--muted);
+  padding: 8px 20px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all .3s ease;
+}
+
+.tab-btn:hover, .tab-btn.active {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: rgba(0, 212, 255, 0.08);
+}
+
+/* 5. Layout & Typography */
+.sec-title { 
+  font-size: 1.6rem; 
+  font-weight: 700; 
+  color: #fff; 
+  margin-bottom: 24px; 
+}
+
+.card-glass { 
+  background: var(--surface); 
+  border: 1px solid var(--border); 
+  border-radius: 12px; 
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+}
+
+/* 6. Forms & Inputs */
+.dark-input {
+  background: var(--bg) !important;
+  border: 1px solid var(--border) !important;
+  color: var(--text) !important;
+  border-radius: 8px !important;
+  padding: 10px 15px !important;
+}
+
+.dark-input:focus {
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 0 2px rgba(0, 212, 255, 0.2) !important;
+}
+
+.btn-accent {
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  color: #fff; 
+  border: none; 
+  border-radius: 8px; 
+  font-weight: 600;
+  transition: transform 0.2s;
+}
+
+.btn-accent:hover {
+  transform: translateY(-2px);
+  color: #fff;
+}
+
+/* 7. Tables */
+.table-wrap { 
+  border-radius: 12px; 
+  overflow: hidden; 
+  border: 1px solid var(--border); 
+}
+
+.table-dark { 
+  --bs-table-bg: var(--surface); 
+  font-size: 0.9rem; 
+  margin-bottom: 0;
+}
+
+.table-dark thead th { 
+  color: var(--accent); 
+  border-color: var(--border); 
+  font-family: 'JetBrains Mono', monospace; 
+  padding: 15px;
+}
+
+.table-dark tbody td {
+  padding: 12px 15px;
+  border-color: var(--border);
+  vertical-align: middle;
+}
+
+/* 8. Status Badges */
+.badge-valid { color: var(--success); font-weight: 600; }
+.badge-expired { color: var(--danger); font-weight: 600; }
+
+/* 9. Feedback & Analytics */
+.toast-msg {
+  position: fixed; 
+  bottom: 30px; 
+  right: 30px;
+  background: var(--surface); 
+  border: 1px solid var(--accent);
+  color: var(--accent); 
+  padding: 14px 28px; 
+  border-radius: 10px; 
+  z-index: 9999;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+
+.hint { 
+  color: var(--muted); 
+  font-size: 0.85rem; 
+}
+
+/* 10. Login Specifics */
+#login-page {
+  background: radial-gradient(circle at center, #101827 0%, #080c14 100%);
+}
+
+#login-page .card-glass {
+  border: 1px solid rgba(0, 212, 255, 0.2);
+}

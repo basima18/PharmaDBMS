@@ -1,0 +1,17 @@
+{
+  "name": "pharma_db",
+  "version": "1.0.0",
+  "description": "Pharmaceutical Supply Chain Management System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "mysql2": "^3.20.0"
+  },
+  "author": "Group 14",
+  "license": "ISC"
+}
