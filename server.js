@@ -3,11 +3,11 @@ const mysql = require('mysql2');
 const cors = require('cors');
 
 const db = mysql.createConnection({
-  host: 'localhost',
+  host: 'mysql.railway.internal',
   port: 3306, 
   user: 'root',
-  password: 'ashna123',
-  database: 'pharma_db'
+  password: 'HdGYqzuUDPEkfTmshVhNJxyMBVxTLrKZ',
+  database: 'railway'
 });
 
 db.connect(err => {
